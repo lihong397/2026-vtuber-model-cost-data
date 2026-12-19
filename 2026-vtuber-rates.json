@@ -1,0 +1,178 @@
+{
+  "updated": "2026-12-18",
+  "source_platforms_usd": [
+    "VGen",
+    "Fiverr",
+    "X/Twitter indie commissions"
+  ],
+  "source_platforms_jpy": [
+    "Coconala (ココナラ)",
+    "nizima by Live2D",
+    "SKIMA",
+    "Tsunagu (つなぐ)"
+  ],
+  "interactive_calculator": "https://2dvtubermaker.com/tools/vtuber-model-cost-calculator?utm_source=github.com",
+  "interactive_calculator_ja": "https://2dvtubermaker.com/ja/tools/vtuber-model-cost-calculator?utm_source=github.com",
+  "base_ranges_usd": {
+    "pngtuber": {
+      "art": [
+        30,
+        350
+      ],
+      "rig": [
+        0,
+        0
+      ],
+      "turnaround_weeks": [
+        1,
+        2
+      ]
+    },
+    "chibi_live2d": {
+      "art": [
+        80,
+        550
+      ],
+      "rig": [
+        80,
+        520
+      ],
+      "turnaround_weeks": [
+        2,
+        5
+      ]
+    },
+    "half_body_live2d": {
+      "art": [
+        180,
+        1650
+      ],
+      "rig": [
+        180,
+        1750
+      ],
+      "turnaround_weeks": [
+        3,
+        8
+      ]
+    },
+    "full_body_live2d": {
+      "art": [
+        320,
+        3000
+      ],
+      "rig": [
+        320,
+        3200
+      ],
+      "turnaround_weeks": [
+        4,
+        12
+      ]
+    }
+  },
+  "base_ranges_jpy": {
+    "pngtuber": {
+      "art": [
+        4000,
+        50000
+      ],
+      "rig": [
+        0,
+        0
+      ],
+      "turnaround_weeks": [
+        1,
+        2
+      ]
+    },
+    "chibi_live2d": {
+      "art": [
+        12000,
+        80000
+      ],
+      "rig": [
+        12000,
+        75000
+      ],
+      "turnaround_weeks": [
+        2,
+        5
+      ]
+    },
+    "half_body_live2d": {
+      "art": [
+        25000,
+        220000
+      ],
+      "rig": [
+        25000,
+        240000
+      ],
+      "turnaround_weeks": [
+        3,
+        8
+      ]
+    },
+    "full_body_live2d": {
+      "art": [
+        45000,
+        380000
+      ],
+      "rig": [
+        45000,
+        400000
+      ],
+      "turnaround_weeks": [
+        4,
+        12
+      ]
+    }
+  },
+  "addons_usd": {
+    "expression_toggle": [
+      20,
+      45
+    ],
+    "extra_outfit_hairstyle": [
+      180,
+      380
+    ],
+    "vbridger_rigging": [
+      150,
+      400
+    ],
+    "vbridger_software_steam": 9.99,
+    "vtube_studio_watermark_dlc": 14.99,
+    "commercial_streaming_surcharge_pct": 50,
+    "full_ip_buyout_surcharge_pct": 100,
+    "nda_privacy_surcharge_pct": [
+      20,
+      50
+    ]
+  },
+  "addons_jpy": {
+    "expression_toggle": [
+      1000,
+      5000
+    ],
+    "cheek_puff": [
+      8000,
+      10000
+    ],
+    "tongue_out": [
+      18000,
+      20000
+    ],
+    "extra_outfit": [
+      35000,
+      150000
+    ],
+    "vbridger_rigging": [
+      25000,
+      55000
+    ],
+    "commercial_streaming_surcharge_pct": 50,
+    "copyright_transfer_surcharge_pct": 100
+  }
+}
